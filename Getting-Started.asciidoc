@@ -56,7 +56,12 @@ On a mac call
 [source,bash]
 $ dist/nwtespapp.app/Contents/MacOS/node-webkit
 
-.Combine creation and starting the app in one line with grunt
-[TIP]
-on linux: dist-linux && dist/node-webkit
-on mac: dist-linux && dist/nwtespapp.app/Contents/MacOS/node-webkit
+Combine creation and starting the app in one line with grunt
+
+On a linux call
+[source,bash]
+$ dist-linux && dist/node-webkit
+
+On a mac call
+[source,bash]
+$ dist-linux && dist/nwtespapp.app/Contents/MacOS/node-webkit
