@@ -11,7 +11,7 @@ Initialize your app with the following command. For this you have to answer some
 [source,bash]
 $ yo node-webkit
 
-Now you are ready to start developing you application.
+Now you are ready to start developing your application.
 
 == Structure
 
