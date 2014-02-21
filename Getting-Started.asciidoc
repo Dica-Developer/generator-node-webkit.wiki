@@ -42,6 +42,8 @@ $ grunt dist-mac
 
 The resulting application can then be found in the folder dist.
 
+== Running the application
+
 You can run it now with the following commands depending again on your dev platform.
 
 On a linux call
