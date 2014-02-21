@@ -1,1 +1,1 @@
-Welcome to the generator-node-webkit wiki!
+[Getting Started](https://github.com/Dica-Developer/generator-node-webkit/wiki/Getting-Started)
