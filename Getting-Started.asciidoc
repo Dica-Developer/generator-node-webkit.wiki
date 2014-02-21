@@ -49,18 +49,18 @@ You can run it now with the following commands depending again on your dev platf
 On a linux call
 [source,bash]
 $ cd dist
-$ ./node-webkit nw.app
+$ ./node-webkit myfirstnwapp.app
 
 On a mac call
 [source,bash]
-$ dist/nwtespapp.app/Contents/MacOS/node-webkit
+$ dist/myfirstnwapp.app/Contents/MacOS/node-webkit
 
 Combine creation and starting the app in one line with grunt
 
 On a linux call
 [source,bash]
-$ grunt dist-linux && cd dist && ./node-webkit nw.app
+$ grunt dist-linux && cd dist && ./node-webkit myfirstnwapp.app
 
 On a mac call
 [source,bash]
-$ grunt dist-linux && dist/nwtespapp.app/Contents/MacOS/node-webkit
+$ grunt dist-linux && dist/myfirstnwapp.app/Contents/MacOS/node-webkit
