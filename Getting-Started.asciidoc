@@ -1,0 +1,59 @@
+== Setup
+Create a folder for your application e.g.
+[source,bash]
+$ mkdir myFirstNWApp
+
+Then change into the newly created folder.
+[source,bash]
+$ cd myFirstNWApp
+
+Initialize your app with the following command. For this you have to answer some questions about your app and select what platforms your app should be targeted on.
+[source,bash]
+$ yo node-webkit
+
+Now you are ready to start developing you application.
+
+== Structure
+
+The node-webkit-generator creates the following folders.
+[format="csv",cols="2"]
+[options="header"]
+|======
+Folder,What is it for?
+app,This is the folder where your node-webkit application will be go in. After first initialization there will be an hello world application inside. You can structure it how you want. The requirement is that the package.json file is directly in the app folder.
+resources,This folder stores files necessary to build different distributions from your application e.g. the node-webkit binaries.
+|======
+
+== Building the application
+
+To test your app you have to build a distribution from it. Depending on your development system you have to use one of the following grunt tasks.
+
+On a linux call
+[source,bash]
+$ grunt dist-linux
+
+On a pc call
+[source,bash]
+$ grunt dist-win
+
+On a mac call
+[source,bash]
+$ grunt dist-mac
+
+The resulting application can then be found in the folder dist.
+
+You can run it now with the following commands depending again on your dev platform.
+
+On a linux call
+[source,bash]
+$ dist/node-webkit
+
+On a pc call
+[source,bash]
+$ dist/node-webkit
+
+On a mac call
+[source,bash]
+$ dist/nwtespapp.app/Contents/MacOS/node-webkit
+
+TIP: Combine creation and starting the app in one line with grunt dist-linux && dist/node-webkit
