@@ -48,11 +48,8 @@ You can run it now with the following commands depending again on your dev platf
 
 On a linux call
 [source,bash]
-$ cd dist && ./node-webkit nw.app
-
-On a pc call
-[source,bash]
-$ dist/node-webkit
+$ cd dist
+$ ./node-webkit nw.app
 
 On a mac call
 [source,bash]
