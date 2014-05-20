@@ -1,0 +1,51 @@
+## on dist creation
+<table>
+  <th>current platform</th>
+  <th>target platform</th>
+  <th>possible</th>
+  <tr>
+    <td>win</td>
+    <td>mac</td>
+    <td>:heavy_minus_sign:</td>
+  </tr>
+  <tr>  
+    <td>win</td>
+    <td>linux</td>
+    <td>:heavy_minus_sign:</td>
+  </tr>
+  <tr>
+    <td>win</td>
+    <td>win</td>
+    <td>:heavy_check_mark:</td>
+  </tr>
+  <tr>
+    <td>linux</td>
+    <td>mac</td>
+    <td>:heavy_minus_sign:</td>
+  </tr>
+  <tr>
+    <td>linux</td>
+    <td>linux</td>
+    <td>:heavy_check_mark:</td>
+  </tr>
+  <tr>
+    <td>linux</td>
+    <td>win</td>
+    <td>:heavy_check_mark:</td>
+  </tr>
+  <tr>
+    <td>mac</td>
+    <td>mac</td>
+    <td>:heavy_check_mark:</td>
+  </tr>
+  <tr>
+    <td>mac</td>
+    <td>linux</td>
+    <td>:heavy_minus_sign:</td>
+  </tr>
+  <tr>
+    <td>mac</td>
+    <td>win</td>
+    <td>:heavy_check_mark:</td>
+  </tr>
+</table>
