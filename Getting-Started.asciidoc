@@ -59,8 +59,8 @@ Combine creation and starting the app in one line with grunt
 
 On a linux call
 [source,bash]
-$ grunt dist-linux && cd dist && ./node-webkit myfirstnwapp.app
+$ grunt dist-linux && cd dist && ./linux64/node-webkit myfirstnwapp.app
 
 On a mac call
 [source,bash]
-$ grunt dist-mac && dist/myfirstnwapp.app/Contents/MacOS/node-webkit
+$ grunt dist-mac && dist/MacOS64/myfirstnwapp.app/Contents/MacOS/node-webkit
