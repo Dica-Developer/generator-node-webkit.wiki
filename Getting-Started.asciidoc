@@ -53,7 +53,7 @@ $ ./node-webkit myfirstnwapp.app
 
 On a mac call
 [source,bash]
-$ dist/myfirstnwapp.app/Contents/MacOS/node-webkit
+$ dist/MacOS64/myfirstnwapp.app/Contents/MacOS/node-webkit
 
 Combine creation and starting the app in one line with grunt
 
