@@ -30,7 +30,8 @@ To test your app you have to build a distribution from it. Depending on your dev
 
 On a linux call
 [source,bash]
-$ grunt dist-linux
+$ grunt dist-linux # for 64bit
+$ grunt dist-linux32 # for 32bit
 
 On a pc call
 [source,bash]
@@ -38,7 +39,8 @@ $ grunt dist-win
 
 On a mac call
 [source,bash]
-$ grunt dist-mac
+$ grunt dist-mac # for 64bit
+$ grunt dist-mac32 # for 32bit
 
 The resulting application can then be found in the folder dist.
 
