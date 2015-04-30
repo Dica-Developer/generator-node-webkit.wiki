@@ -7,6 +7,10 @@ Then change into the newly created folder.
 [source,bash]
 $ cd myFirstNWApp
 
+Download the package necessary for initializing your app.
+[source,bash]
+$ npm install generator-node-webkit
+
 Initialize your app with the following command. For this you have to answer some questions about your app and select what platforms your app should be targeted on.
 [source,bash]
 $ yo node-webkit
