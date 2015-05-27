@@ -29,3 +29,5 @@
 4. a) watch task e.g. `grunt platform_nwjs_version` or `grunt run`, should contain watching for changes
 4. b) app creation taks e.g. `grunt platform_nwjs_version` or `grunt app`
 5. call `grunt package` create a distribution/package out of it for several platforms, e.g. dmg, msi, exe, deb and rpm supplied as options
+
+### Questions / Suggestions
