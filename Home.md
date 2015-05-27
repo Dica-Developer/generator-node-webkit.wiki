@@ -1,4 +1,4 @@
-[Blueprint for Version 2.0](https://github.com/Dica-Developer/generator-node-webkit/wiki/BlueprintVersion20)
+[Blueprint for Version 2.0](https://github.com/Dica-Developer/generator-node-webkit/wiki/Blueprint-Version-2.0)
 
 [Getting Started](https://github.com/Dica-Developer/generator-node-webkit/wiki/Getting-Started)
 
